@@ -1,32 +1,45 @@
-# Pixel Perfect Scene
+# Brasa ERP — Sistema de Gestión para Restaurantes
 
-Implement exactly the screenshot and nothing else
+Sistema ERP diseñado para la administración integral de restaurantes, incluyendo control de comedor, comandas, cocina, bar, caja, métricas en tiempo real y gestión de usuarios.
 
-This project was built with [Lovable](https://lovable.dev).
+---
 
-## Build with Lovable
+## URLs en Producción (Nube)
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/9a6cad89-a806-4fec-b40b-08f60d333fdd).
+* **Frontend (AWS EC2):** http://3.133.79.144:3000
+* **API Backend / Base de Datos:** https://c--2e342e62-63c9-4285-ab38-de39e4546716-prod.lovable.cloud
+* **Repositorio de Código:** https://github.com/Ernest4567/Brase-erp
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+---
 
-## Development
+## Stack Tecnológico
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-The frontend uses React with JavaScript/JSX and Vite.
+* **Frontend:** React.js + Vite + TanStack Router/Start
+* **Backend / API:** Node.js + RESTful API (JSON) / Supabase
+* **Base de Datos:** PostgreSQL (ORM: Drizzle)
+* **Despliegue (Cloud):** Amazon Web Services (AWS EC2 con Ubuntu Server y PM2)
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+---
 
-## Deployment
+## Módulos Principales
 
-`npm run build` creates the static SPA in `dist/`. See
-[docs/deployment-amplify.md](docs/deployment-amplify.md) for S3/CloudFront or
-Amplify deployment and Supabase configuration.
-# Brase-erp
+* **Login y Autenticación:** Validación de usuarios y control de sesiones contra la base de datos.
+* **Dashboard:** Visualización de métricas en tiempo real (ventas del día, órdenes activas y estado de turno).
+* **Operación del Restaurante (CRUD):** Gestión de comedor, comandas, cocina, bar y caja.
+* **Usuarios y Roles:** Control de accesos por perfil.
+
+---
+
+## Instalación y Ejecución en Local
+
+### Requisitos previos
+* Node.js v20 o superior
+* npm
+* Git
+
+### Pasos para correr el proyecto
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/Ernest4567/Brase-erp.git](https://github.com/Ernest4567/Brase-erp.git)
+   cd Brase-erp
