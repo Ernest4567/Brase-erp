@@ -86,6 +86,12 @@ export const Route = createRootRouteWithContext()({
     errorComponent: ErrorComponent,
 });
 function RootShell({ children }) {
+    if (typeof document !== "undefined" && document.getElementById("root")) {
+        return (<>
+          <HeadContent />
+          {children}
+        </>);
+    }
     return (<html lang="es">
       <head>
         <HeadContent />
